@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Love Card</title><style>
+body{margin:0;display:flex;justify-content:center;align-items:center;height:100vh;background:linear-gradient(#ffd6e7,#fff);}
+.card{background:#fff;padding:40px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.2);text-align:center;animation:pop 1s}
+h1{color:#e91e63}button{padding:10px 20px;margin:10px;border:none;border-radius:10px;background:#e91e63;color:#fff}
+.flower{position:fixed;top:-20px;animation:fall 8s linear infinite;font-size:24px}
+@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style></head><body><div class="card"><h1>🌸 I Love You ❤️</h1><p>Will you accept my love?</p><button onclick="alert('Thank you ❤️')">Yes</button><button onclick="alert('Maybe someday 😊')">No</button></div>
+<script>
+for(let i=0;i<25;i++){let f=document.createElement('div');f.className='flower';f.textContent='🌸';f.style.left=Math.random()*100+'vw';f.style.animationDelay=(Math.random()*8)+'s';document.body.appendChild(f);}
+</script></body></html>
